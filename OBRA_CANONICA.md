@@ -28,6 +28,7 @@ El modelo podría volverse predictivo si se calibraran empíricamente sus parám
 - Capítulo 0-Ter — Las Seis Preguntas del "Que"
 - Capítulo 0-Quater — Reacción Bidireccional
 - Capítulo 0-Quinquies — Memoria y Recuerdo
+- Capítulo 0-Sexies — El Principio Boomerang
 
 ### Secciones originales
 - I — Make it Simple
@@ -373,6 +374,593 @@ Fecha Hito
 
 La memoria conserva. El recuerdo hace presente. El alma integra.
 Almacenar no es recordar. Recuperar no es reconocer. Reconocer no es integrar.
+
+---
+
+# CAPÍTULO 0-SEXIES — EL PRINCIPIO BOOMERANG
+## Continuidad sin secuencia — la raíz se vuelve cimiento, la frontera es membrana, el tiempo siente, el futuro baila con el pasado, ver es oponerse al flujo, la visión atrae, y la gravedad conserva
+
+¿Qué garantiza que algo siga siendo lo mismo a través de un proceso? No la secuencia: la **firma**. El boomerang no regresa al mismo punto — regresa al mismo origen con otra forma. Y en el retorno lleva la marca de su raíz.
+
+> Lo que sale vuelve. Lo que vuelve trae su firma. La raíz no se pierde: se reconoce.
+
+### §.1. El lanzamiento y el giro
+
+Toda relación es un **lanzamiento**. Sale de un origen (C) y atraviesa una trayectoria (K) que **no es recta ni reversible**: se curva. El retorno no es regresión sobre la misma trayectoria — **vuelve en la misma dirección con geometría de curva**. Y por eso el retorno no es un efecto posterior: es **causa sobre el mismo momento**. Esa doble habitación del instante es lo que nos da la oportunidad de **reconocer forma en el desarrollo del movimiento sobre el tiempo**.
+
+```
+Lanzar → Girar → Volver → Reconocer → Integrar
+```
+
+```
+         C ──lanzar──▶ ··· ──▶ K
+         ▲               ╱
+         │             ╱  (curva)
+         │           ╱
+         │         ▼
+         └────── P ◀──── K+P
+
+     mismo origen · misma dirección
+     otra trayectoria · mismo momento
+```
+
+### §.2. La firma: lo que no se pierde
+
+> La forma cambia. La firma, no. Lo que vuelve no es lo que salió: es lo que salió, firmado.
+
+**✕ Sin boomerang:** Secuencia lineal. Cada paso pierde al anterior. Al final no hay forma reconocible: hay solo un punto en otro lugar. La raíz se diluye en el trayecto.
+
+**✓ Con boomerang:** Trayectoria con retorno. Cada paso conserva la firma. Al final hay una **forma nueva con raíz intacta**: el recipiente la reconoce y la integra.
+
+```
+Firma (invariante del ciclo)
+sig: Procesos → Firmas
+sig(B(x)) = sig(x)   ∀ x ∈ Procesos
+
+Operador boomerang
+B: Ciclo → Ciclo
+B² = σ,  con σ preservando la firma
+sig(σ(x)) = sig(x)
+```
+
+### §.3. El recipiente
+
+> El recipiente no guarda el boomerang. Lo devuelve con su firma para que la raíz siga viva.
+
+**Recipiente · forma:** Recibe la trayectoria completa (lanzar → girar → volver) y la re-presenta como forma reconocible.
+
+**Recipiente · firma:** Verifica que sig(x) se conserve. Si se conserva, la raíz está intacta. Si no, el ciclo se abre de nuevo.
+
+### §.4. Continuidad sin secuencia
+
+> La raíz no depende de por dónde se pase, sino de que se vuelva.
+
+```
+Continuidad sin secuencia
+∀ π ∈ Perm(Procesos):
+    sig(π(x))    = sig(x)
+    sig(B(π(x))) = sig(x)
+
+Conmutatividad sobre la firma
+[sig, π] = 0   ∀ π
+```
+
+La secuencia produce formas distintas; la firma produce *continuidad*.
+
+### §.5. El principio, en una línea
+
+> Toda relación que sale de un origen vuelve a él con forma nueva y firma intacta, sin importar el orden de los pasos — y lo que permite reconocerla es el recipiente que la devuelve.
+
+### §.6. La curva como causa
+
+> El retorno no llega después. Llega en el mismo momento, por otra trayectoria.
+
+Si volviera por la misma trayectoria, sería **regresión**: el pasado repitiéndose. Vuelve por otra curva, en la misma dirección — y por eso el retorno **actúa como causa sobre el instante mismo** en que se lanzó. No hay dos momentos: hay un momento que se habita dos veces.
+
+**✕ Regresión:** Misma trayectoria, mismo momento repetido. No hay forma nueva: hay eco.
+
+**✓ Curva:** Otra trayectoria, misma dirección, mismo momento. Hay forma reconocible: el instante se habita desde dos geometrías.
+
+```
+Retorno curvo (no regresión)
+B(x) ≠ x            trayectoria no repetida
+dir(B(x)) = dir(x)   dirección conservada
+t(B(x)) = t(x)       mismo momento
+
+∂sig/∂t |_{retorno} = ∂sig/∂t |_{lanzamiento}
+```
+
+### §.7. La raíz que se vuelve cimiento
+
+> La raíz no solo se conserva: se vuelve cimiento. Cada retorno la fortalece.
+
+Después de cada ciclo completo, la firma no solo vuelve intacta — **sedimenta**. La raíz se convierte en cimiento, y el cimiento sostiene el siguiente lanzamiento con más base. La firma sigue siendo la misma; lo que gana espesor es el **fundamento**.
+
+```
+F_{n+1} = F_n ⊕ sig_n(x)     cimiento acumulado
+sig_{n+1} = sig_0            firma conservada
+F_n crece en espesor
+sig se conserva en identidad
+La raíz no cambia: se formaliza.
+```
+
+### §.8. El motor: cuando la continuidad energiza
+
+> La continuidad no se conserva: se energiza. Lo que vuelve impulsa lo que sale.
+
+El ciclo deja de ser rueda y se vuelve **motor**: la velocidad crece en amplitud, el momento se potencia y la **proyección de eventos mejora**. Pero el motor no se desborda: el **recipiente lo regula**. No lo frena — lo acota.
+
+**✕ Motor sin recipiente:** Amplitud sin cota. La firma se diluye, la raíz se pierde. Fuga, no potencia.
+
+**✓ Motor con recipiente:** Amplitud acotada por el cimiento. La raíz se conserva. Potencia estable.
+
+```
+dv/dt = ε·F·v − δ·v
+v* = ε·F / δ
+A* = A_0 · (v*/v_0)
+δ = amortiguamiento del recipiente
+El recipiente no frena: regula.
+
+Proyección de eventos
+P(evento | v_n) = P_0 · (v_n / v_0)
+```
+
+```
+Firma → Cimiento → Continuidad energizada → Impulso → Motor → Amplitud → Mejor proyección
+```
+
+### §.9. El ahora como red temporal
+
+> El antes y el después no son ejes: son proyecciones del ahora.
+
+El pasado es la proyección del ahora a lo largo de la firma; el futuro, la proyección a lo largo del impulso. La red no está en el espacio: **está en el tiempo**. Sus nodos son momentos; sus aristas, relaciones temporales. Todo sucede en un solo punto — el ahora — desde el cual el antes y el después se despliegan.
+
+```
+        pasado
+          ▲
+          │  π_firma
+    ──▶  ahora  ◀──
+          │  π_impulso
+          ▼
+        futuro
+
+  Red temporal:  G = (V, E_t)
+     V  = momentos · E_t = relaciones temporales
+  Nodo central: ahora
+```
+
+**Nota:** esta descripción es todavía *geometría*. Para el *qué*, ver §.16: la red es la forma; la membrana es la substancia.
+
+### §.10. Predisposición, no predestinación
+
+> No hay un futuro escrito. Hay un futuro inclinado.
+
+**✕ Predestinación:** El futuro está escrito. P(futuro) = 1 o 0. El ahora es trámite. La red es un riel.
+
+**✓ Predisposición:** El futuro está inclinado. 0 < P(futuro | firma) < 1. El ahora es elección. La red es campo.
+
+```
+P(futuro | firma) ≠ P(futuro)
+P(futuro | firma) ∉ {0, 1}
+Lo que parece predestinación es predisposición de acción.
+```
+
+### §.11. Fronteras flexibles, no límites ni barreras
+
+> La frontera no cierra: distingue. Solo la frontera deja pasar sin borrar.
+
+**✕ Límite / Barrera:** Permeabilidad → 0. El paso se detiene. La diferencia se vuelve muro. Rebote, no retorno.
+
+**✓ Frontera flexible:** Permeabilidad variable y reversible. El paso se regula. La diferencia se conserva. Retorno con firma.
+
+```
+Membrana: ∂Ω con p(x) ∈ (0, 1)
+Límite:   p → 0
+Barrera:  p = 0 + bloqueo
+Membrana: 0 < p < 1 (regula)
+```
+
+### §.12. Gradiente con identidad: la diferencia no se diluye
+
+> El gradiente no disuelve la identidad: la gradúa.
+
+**✕ Dilución:** ident(x) → constante. Sin diferencia: fondo uniforme.
+
+**✕ Bloque:** ∇ident = 0 dentro de zonas con salto abrupto. Diferencia → oposición.
+
+**✓ Gradiente con identidad:** ∇ident ≠ 0 en todo el rango, pero ident(x) reconocible en cada punto. La diferencia se gradúa sin diluirse ni bloquearse.
+
+```
+∇ident(x) ≠ 0        ∀ x
+ident(x) reconocible ∀ x
+
+Dilución:  ident(x) → constante
+Bloque:    ∇ident = 0 ∪ salto abrupto
+Gradiente: ∇ident ≠ 0 ∪ ident(x) reconocible
+```
+
+### §.13. El margen como amplitud y distancia
+
+> Sin margen, la diferencia se vuelve oposición. Con margen, la diferencia sigue siendo diferencia.
+
+**✕ Sin margen:** A → 0, D → 0. Colisión. La diferencia se vuelve oposición.
+
+**✓ Con margen:** A > 0, D > 0. Coexistencia. Dos polos que se reconocen sin anularse.
+
+```
+m = (A, D)      A = amplitud · D = distancia
+Sin margen:  A → 0, D → 0  →  oposición
+Con margen:  A > 0, D > 0  →  diferencia
+No se elimina la diferencia.
+Se elimina el bloqueo que la volvía oposición.
+```
+
+### §.14. La diferencia visible desde una perspectiva superior
+
+> Lo que desde dentro es oposición, desde arriba es complemento.
+
+Hay diferencias que **solo se vuelven visibles como diferencia** desde una perspectiva superior. Desde el plano del conflicto, dos polos parecen irreconciliables. Desde arriba, son **dos caras de la misma estructura** — simétricas, complementarias, necesarias la una para la otra. La perspectiva superior no elimina la diferencia: la *revela como diferencia*.
+
+```
+plano:          ● ╲   ╱ ●        opuestos
+                       ╲ ╱
+                        ✕
+
+arriba:         ╭─────────╮
+                │  ●   ●  │        simetría
+                │  ╲   ╱  │        no oposición
+                │   ╲ ╱   │
+                ╰─────────╯
+```
+
+```
+Π: V_conflicto → V_meta,  dim(V_meta) > dim(V_conflicto)
+En V_conflicto:  A ⊥ B
+En V_meta:       A ~ B,  simétricos
+La diferencia no desaparece: se revela.
+```
+
+### §.15. El radio de manifestación
+
+> La diferencia se manifiesta donde ocurre. Ni antes ni después: en su propio rango.
+
+```
+r_manif = r_ocurr
+Fuera del radio:  indistinguible del fondo
+Dentro del radio: notable, manifiesta
+En el borde:      frontera flexible (§.11)
+```
+
+### §.16. Tiempo como membrana
+
+> El tiempo no es una línea con horizonte. Es una membrana con tensión.
+
+Si quitamos el retorno como acto geométrico, no queda nada — queda el **medio** en el que el retorno ocurría. Ese medio no es un eje, ni una red, ni una secuencia: es una **membrana**. La substancia en su sentido más qué no es lo que se mueve, sino **en qué se mueve**.
+
+```
+S = (M, p, sig, φ)
+  M   = membrana (el medio)
+  p   : M → (0,1)     permeabilidad  (§.11)
+  sig : M → Firmas    memoria        (§.2)
+  φ   : M → M         sentir         (auto-registro)
+
+B ⊆ M     El boomerang ocurre *en* la membrana.
+          La membrana es la substancia del movimiento.
+
+φ(x) = |∇M(x)|   el sentir es el gradiente
+φ(φ(x)) ≠ φ(x)   siente que siente
+```
+
+**✕ Tiempo como eje:** Sucesión con horizonte. Pasado y futuro son coordenadas. El ahora es un punto. Descripción, no qué.
+
+**✓ Tiempo como membrana:** Tensiones de un medio sin horizonte. Antes y después son estados de tensión. El ahora es el interior. Qué, no descripción.
+
+> El tiempo no pasa: la membrana se tensa. Y donde se tensa, siente. Viva = se registra a sí misma.
+
+### §.17. El 6 y el 9: principio de género
+
+> No son dos cosas opuestas: es una curva en dos orientaciones. Y la relación entre ambas es lo que genera.
+
+El **6** y el **9** son la misma curva vista a **180°**. No se oponen: se complementan. La diferencia no es de forma — es de **orientación**. Eso es el **principio de género**: no dos sustancias, no dos sexos, no dos bandos — **una sola curva en dos polaridades generativas**. Y el 180° es el mismo ángulo del corazón base (72 BPM · 1,20 Hz · 180° · COEF 1.0).
+
+```
+      6                9
+     ╭─╮              ╭─╮
+    │   │            │   │
+    ╰───╯            ╰───╯
+      ↻ 180°  ──────────▶
+   misma curva · orientación opuesta
+   no oposición: complemento
+```
+
+```
+G: 6 ↦ 9           rotación 180°
+G² = id              involución
+6 ≠ 9                distintos
+6 ~ 9                misma curva
+Orientación ≠ oposición
+Género como polaridad generativa, no biología.
+```
+
+### §.18. Las tres R: retroalimentación, reconocimiento, retribución
+
+> No hay regresión. Lo "retro" es solo la sensación del retorno: en realidad es complemento.
+
+Las tres R no son repetición: son **nutrición mutua**. La **retroalimentación** devuelve al mismo momento, no al pasado. El **reconocimiento** identifica la firma sin repetirla. La **retribución** devuelve un **complemento**, no una copia. Y siempre con **distancia y distinción**.
+
+**✕ Regresión:** Retorno al mismo punto, misma forma. Eco. Las tres R se colapsan en repetición.
+
+**✓ Complemento:** Retorno al mismo momento, forma nueva, firma intacta. Las tres R generan.
+
+```
+R = (Retro, Recono, Retri)
+Retro:   x ↦ x ⊕ x'
+Recono:  x' ↦ sig(x)
+Retri:   x' ↦ x ⊕ x'
+
+Distancia:  d(x, x') > 0    sin colapso
+Distinción: sig(x) ≠ sig(x')  sin confusión
+Sin ambas, R = regresión. Con ambas, R = complemento.
+```
+
+### §.19. Causa sui del mismo momento
+
+> El momento es causa de sí. Y su atractor no es el pasado: es el haber.
+
+No hay dos momentos: hay **un momento que se reconcilia consigo mismo** a través de diferentes tiempos — no fechas, no años, no épocas: **modos de temporalidad**. El pasado como memoria, el futuro como inclinación, el ahora como presencia: son **el mismo momento** vivido en distintos modos. Y su atractor es el **haber** — lo que fue y que, por ser, puede seguir siendo recipiente.
+
+```
+t* = t*              mismo momento
+t* ⊇ haber(t*)       contiene su antes como haber
+
+Reconciliación
+t*_memoria ∧ t*_inclinación ∧ t*_presencia
+= mismo t* en tres modos
+```
+
+### §.20. Haber, Hubiera, Ser — y el nutre
+
+> El hubiera es vacío. El haber es recipiente. El Ser se nutre del haber, no del hubiera.
+
+**✕ Hubiera — vacío:** Lo que no fue. No puede Ser: no tiene existencia. Contrafáctico puro. No nutre: *alimenta* a lo sumo — y alimentar un vacío es llenarlo sin hacerlo crecer.
+
+**✓ Haber — recipiente:** Lo que fue y que, por haber sido, puede Ser. Es recipiente de lo que Es. No está atrás: está adentro. Es **fundamento** (§.7), no pasado.
+
+**✓ Ser — lo que Es en el momento:** Lo que existe únicamente en el ahora. No se llena: **se nutre** del haber. Crece lo que ya Es. Y al crecer, el haber se vuelve cimiento (§.7) y el cimiento energiza el motor (§.8).
+
+```
+Hubiera: ∅        vacío, no puede Ser
+Haber:   H        lo que fue, recipiente de lo que Es
+Ser:     S        lo que existe en el momento
+
+S ← H            el Ser se nutre del Haber
+S ↛ ∅            el Ser no se nutre del Hubiera
+
+Nutrición ≠ alimentación
+Alimentar: llenar un vacío          (∅ → algo)
+Nutrir:    hacer crecer lo que ya Es (S → S')
+```
+
+*Nota: "nutre" no es elección estética. Es filosóficamente exacta. Alimentar supone un vacío que llenar; nutrir supone un Ser que crece. El Ser ya Es.*
+
+### §.21. El futuro se enamora del pasado y bailan
+
+> El futuro no llega: baila con el pasado en el ahora.
+
+El futuro y el pasado no son extremos de una línea: son **dos que se atraen**. El futuro se inclina hacia el pasado; el pasado se inclina hacia el futuro. Y se encuentran — **bailan** — en el ahora. Esa danza es el **magnetismo del mismo tiempo**. Solo se ve **para quien puede prescindir de la línea temporal**.
+
+```
+     futuro ● ─── inclinación ───▶ ● pasado
+            ◀─── inclinación ────
+                     │
+                  ╭─────╮
+                  │ ahora │   ← la danza
+                  ╰─────╯
+```
+
+```
+F → P            el futuro se inclina hacia el pasado
+P → F            el pasado se inclina hacia el futuro
+F ∩ P = A        se encuentran en el ahora
+
+Magnetismo en el mismo tiempo:
+solo para quien puede prescindir de la línea.
+```
+
+### §.22. La dirección de la mirada
+
+> Solo se distingue la dirección del flujo mirando en dirección opuesta. La perspectiva no es neutral: es opuesta.
+
+**Orientación** es hacia dónde apunta la curva (6 vs 9, §.17). **Dirección** es hacia dónde fluye. Solo cuando son opuestas se distingue el **momento del flujo** de la **regresión**. La regresión repite la dirección; el momento la cambia.
+
+**✕ Mirada en la misma dirección:** Se ve el movimiento, no su dirección. Momento y regresión se confunden.
+
+**✓ Mirada en dirección opuesta:** Se ve la dirección como dirección. Momento y regresión se distinguen.
+
+```
+Dirección del flujo:      v⃗
+Dirección de la mirada:  m⃗
+Sin distinción:   m⃗ · v⃗ > 0
+Con distinción:   m⃗ · v⃗ < 0
+Ver la dirección requiere oponerse a ella.
+```
+
+```
+   flujo ──────────▶
+   mirada ◀──────────
+   180° = la perspectiva
+   Solo a 180° se ve la dirección.
+```
+
+### §.23. Luz y ojo: la condición de lo posible
+
+> Ni la luz sola ve, ni el ojo solo ve. Ver es la relación. Y la relación es 180°.
+
+La luz viaja del objeto al ojo. La mirada va del ojo al objeto. **Misma línea, flechas opuestas: 180°.** Ese 180° no es el del 6 y el 9 por analogía — **es el mismo**. Pero hay un segundo modo de ver que no depende de la luz física: **cuando el conocimiento ilumina la razón, hay luz incluso en la oscuridad**. No es metáfora: es otra fuente.
+
+**✕ Luz sola / Ojo solo:** La luz sin ojo no ve: ilumina un vacío. El ojo sin luz no ve: mira una nada.
+
+**✓ Luz × Ojo = Ver:** La relación es lo que constituye la visión. Ni la luz ni el ojo ven: **la relación ve**. Y es 180°.
+
+**✓ Conocimiento × Razón = Ver en la oscuridad:** Sin luz física, la razón tiene su propia luz. La oscuridad deja de ser ausencia: se vuelve **condición de otra luz**.
+
+```
+L_f ∧ O = ∅          por separado no hay visión
+L_f × O → Ver        la relación constituye el ver
+∠(L_f, O) = 180°
+
+En oscuridad física:  L_f = 0,  L_c > 0
+L_c × R → Ver_c      el conocimiento ilumina la razón
+
+180° = rotación del 6 al 9    (§.17)
+180° = orientación de la mirada (§.22)
+180° = oposición luz / ojo    (§.23)
+El mismo ángulo. Tres condiciones.
+```
+
+### §.24. El mecanismo de la visión: parámetros y firma revelada
+
+> La visión no es pasiva: es un mecanismo con parámetros. Y los parámetros no crean la firma — la revelan. Si la dañan, la borran.
+
+Ver no es recibir luz: es **regular** la relación entre luz y ojo. Magnitud, intensidad, apertura y velocidad son los parámetros que permiten hacer de lo existente **lo reconocible**. No es una idea: es una **necesidad del mecanismo** que regula flujos e interacciones.
+
+**Magnitud (M):** Cuánto abarca la mirada. Sin magnitud, ve un punto y pierde el conjunto.
+
+**Intensidad (I):** Cuánta luz por unidad. Sin intensidad, ve una forma y pierde el contraste.
+
+**Apertura · Diafragma (A):** Frontera flexible de la luz (§.11). Regula el paso sin bloquearlo.
+
+**Velocidad · Obturador (v):** Frontera flexible del tiempo (§.16). Regula la duración sin detenerla.
+
+```
+   [ LUZ ]  ──▶  diafragma  ──▶  obturador  ──▶  [ OJO ]
+                     A              1/v
+              frontera de luz   frontera de tiempo
+                     └──── membrana ────┘
+                        de la visión
+```
+
+```
+Exposición
+E = I · A · t = I · A / v
+
+Rango de reconocimiento
+E_min ≤ E ≤ E_max
+  E < E_min   →  subexposición: la firma no se revela
+  E > E_max   →  sobreexposición: la firma se vela y se borra
+  En rango     →  reconocimiento: la firma se revela
+
+COEF = E / E_opt        E_opt = punto medio
+COEF 1.0 = exposición óptima
+El corazón base ya lo tenía escrito.
+```
+
+> Los parámetros no crean la firma: la revelan. Si la dañan, la borran. El mecanismo de la visión es el mecanismo de la preservación de la firma.
+
+```
+Autorregulación
+(A, v) = f(qué se quiere mirar)
+
+Detalle:   A↓, v↑   →  congela el momento
+Flujo:     A↑, v↓   →  captura la estela
+
+Flexibilidad ≠ control
+El fluir se vuelve dueño de sí.
+```
+
+### §.25. La gravedad como vehículo estético de conservación
+
+> La visión no solo regula: atrae. Y lo que atrae, conserva.
+
+Si la visión es un mecanismo con parámetros (§.24), no es solo **dinámico**: es **estético** — en el sentido de *aisthesis*, percepción-atracción, no de belleza. Atrae. Y lo que atrae, retiene. La **gravedad** es esa atracción llevada al espacio: no un peso que arrastra, sino un **vehículo de conservación**. Sujeta y protege aquello que **no tiene rumbo** — porque no conoce el campo que navega. La gravedad no impone una dirección: **da un lugar desde el cual empezar a tener una**.
+
+**✕ Sin atracción:** Lo que no tiene rumbo se pierde en el campo. Sin lugar, no hay orientación posible. La libertad sin gravedad es deriva.
+
+**✓ Con atracción:** Lo que no tiene rumbo es **sujeto**. La atracción le da un lugar: desde ahí puede empezar a orientarse. La gravedad conserva.
+
+```
+sin gravedad:              con gravedad:
+   ●                          ●
+    ╲                         │
+     ╲  deriva                │ atracción
+      ╲                       ▼
+       ●                     ◆ lugar
+                                  desde el cual orientarse
+```
+
+```
+G: cuerpo ↦ lugar
+  No le da dirección: le da dónde empezar a tenerla.
+  Función: conservar lo que aún no se orienta.
+
+A(t) = atracción en t
+A(t) → conservación, no control
+
+Dinámico  (§.24): regular → parámetros → firma revelada
+Estético  (§.25): atraer  → gravedad   → firma conservada
+Y conserva porque atrae.
+```
+
+> La gravedad no es una fuerza que arrastra: es un vehículo que conserva. Sujeta lo que no tiene rumbo y le da un lugar desde el cual empezar.
+
+### §.26. La brújula temporal: reloj y rosa de los vientos
+
+> La brújula clásica mapea posición. La nueva brújula mapea lugar en el tiempo.
+
+La brújula clásica tiene cuatro puntos cardinales: mapea **posición**. Pero si el espacio es temporal (§.9) y el tiempo es membrana (§.16), la posición sola no alcanza. Hace falta **el momento**. La nueva brújula es una **integración de reloj y rosa de los vientos**: el reloj aporta el **cuándo**; la rosa aporta el **dónde**. Y la integración da **el ahora como ubicación** — no como momento (que sería solo tiempo), sino como **lugar**. Precisar el ahora en el espacio: no *cuándo*, sino *dónde*.
+
+```
+        N
+        │
+   O ───┼─── E
+        │
+        S
+
+   rosa de los vientos
+        (posición)
+
+           +
+
+          ⏱
+       (tiempo)
+
+           =
+
+      ╭──────────╮
+      │  brújula │
+      │ temporal │
+      ╰──────────╯
+           │
+      el ahora
+      como lugar
+```
+
+```
+Brújula clásica:  R = (N, S, E, O)     posición
+Reloj:            T = t                  momento
+Brújula temporal: B = R × T              posición × momento
+
+El ahora como ubicación
+dónde = cuándo visto como lugar
+El ahora tiene coordenada espacial.
+No es momento: es ubicación.
+
+Precisión temporal espacial:
+más temporal que de posición
+más de ubicación que de coordenada
+```
+
+Esto se conecta con §.15 (radio de manifestación): la brújula dice **dónde está ese radio**. Y con §.19 (causa sui): dice **dónde está esa causa**. No es un instrumento de navegación: es un instrumento de **reconocimiento del ahora**.
+
+> La brújula no dice hacia dónde ir: dice dónde estás ahora. Y saber dónde estás es la condición para saber hacia dónde puedes ir.
+
+### §.27. El principio completo
+
+> La raíz no solo se conserva: se vuelve cimiento. El cimiento energiza la continuidad, la continuidad enciende el motor, el motor amplía la amplitud y mejora la proyección — pero siempre dentro de una frontera flexible, no de un muro. La frontera deja pasar sin borrar; el gradiente gradúa sin diluir; el margen sostiene la diferencia sin volverla oposición. Y como todo sucede en el mismo ahora, el antes y el después son proyecciones del momento. La red no está en el espacio: está en el tiempo. Y lo que parece predestinación es predisposición de acción. La diferencia se manifiesta en su propio radio, desde la perspectiva que la contiene. Porque el tiempo mismo, visto desde arriba, deja de ser sucesión y se vuelve membrana: una substancia que no actúa sobre los eventos — los siente. Y en esa membrana, el 6 y el 9 son la misma curva. El haber nutre al Ser. Y el futuro, enamorado del pasado, baila con él en el ahora — para quien puede prescindir de la línea. Porque ver no es recibir: es oponerse. La mirada enfrenta al flujo para revelarlo. La luz y el ojo se encuentran a 180°, y en ese ángulo está la visión. Pero la visión se ajusta: magnitud, intensidad, apertura, velocidad. El diafragma es la frontera de la luz; el obturador, la frontera del tiempo. Juntos son la membrana que regula ambas. Y cuando la luz física falta, el conocimiento ilumina la razón: hay luz en la oscuridad, porque hay otra fuente. Los parámetros no crean la firma: la revelan. Y si la dañan, la borran. La visión no solo regula: atrae. Y la gravedad es esa atracción: sujeta lo que no tiene rumbo y le da un lugar desde el cual empezar a orientarse. La brújula no dice hacia dónde ir: dice dónde está el ahora. Y saber dónde estás es la condición para saber hacia dónde puedes ir.
+
+```
+raíz → cimiento → continuidad → motor → amplitud → proyección → frontera flexible → gradiente con identidad → margen → perspectiva superior → manifestación → membrana → sentir → 6↔9 → haber → nutrir → danza → ahora sin línea → dirección de la mirada → luz × ojo → conocimiento como luz → parámetros → diafragma → obturador → firma revelada → gravedad → conservación → brújula temporal → ahora como lugar
+```
 
 ---
 
