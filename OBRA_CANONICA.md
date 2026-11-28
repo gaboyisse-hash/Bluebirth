@@ -29,6 +29,7 @@ El modelo podría volverse predictivo si se calibraran empíricamente sus parám
 - Capítulo 0-Quater — Reacción Bidireccional
 - Capítulo 0-Quinquies — Memoria y Recuerdo
 - Capítulo 0-Sexies — El Principio Boomerang
+- Capítulo 0-Undecies — La Disolución de la Jerarquía
 
 ### Secciones originales
 - I — Make it Simple
@@ -960,6 +961,263 @@ Esto se conecta con §.15 (radio de manifestación): la brújula dice **dónde e
 
 ```
 raíz → cimiento → continuidad → motor → amplitud → proyección → frontera flexible → gradiente con identidad → margen → perspectiva superior → manifestación → membrana → sentir → 6↔9 → haber → nutrir → danza → ahora sin línea → dirección de la mirada → luz × ojo → conocimiento como luz → parámetros → diafragma → obturador → firma revelada → gravedad → conservación → brújula temporal → ahora como lugar
+```
+
+---
+
+# CAPÍTULO 0-UNDECIES — LA DISOLUCIÓN DE LA JERARQUÍA
+## Rol, función, aspecto y relación — la posibilidad como permiso concedido en cualquier dirección
+
+Si el 0 es fundamento y el 1 es vertical, la tentación es decir "el 1 está arriba, el 0 abajo". Pero el sistema entero dice lo contrario: **no hay arriba ni abajo, hay relaciones**. La jerarquía es el **bloque** (§.12 de 0-Sexies) aplicado a la estructura: un muro vertical que dice "esto domina aquello". Y lo que domina no existe: lo que existe es **rol, función, aspecto y relación**. La jerarquía es la ilusión. La relación es la realidad.
+
+> La jerarquía es la ilusión de la realidad. Lo que existe no está arriba ni abajo: está en relación.
+
+### §.1. La jerarquía como ilusión
+
+> La jerarquía no es una estructura: es un muro vertical disfrazado de estructura.
+
+Una **jerarquía** es una ordenación vertical donde cada nivel **domina** al inferior. Pero el sistema entero ha rechazado los bloques: solo hay fronteras flexibles (§.11 de 0-Sexies), gradientes con identidad (§.12), márgenes sin oposición (§.13). La jerarquía es exactamente el **bloque**: un muro que separa y dice "esto está por encima de aquello". Y como el bloque es ilusión, la jerarquía también lo es.
+
+**✕ Jerarquía (bloque vertical):** Niveles que dominan. Arriba y abajo. El superior manda, el inferior obedece. La relación es de poder, no de función. El muro, no la membrana.
+
+**✓ Relación (red sin centro):** Roles que se conectan. Ni arriba ni abajo. Lo que hay es función, no rango. La relación es de complemento, no de dominio. La membrana, no el muro.
+
+```
+Jerarquía
+  H: nivel_n → nivel_{n−1}   (dominación)
+  relación de poder, no de función
+
+Relación
+  R: rol_a ↔ rol_b            (complemento)
+  relación de función, no de rango
+
+H es un bloque (§.12 de 0-Sexies).
+R es una frontera flexible (§.11 de 0-Sexies).
+La jerarquía es la ilusión.
+La relación es la realidad.
+```
+
+```
+jerarquía:              relación:
+    ▲                      ●───●
+    │                      │ ╲ │
+   ─┼─                     ●───●
+    │                      │ ╲ │
+    ▼                      ●───●
+  vertical              red
+  dominación            complemento
+```
+
+> La jerarquía es el bloque disfrazado de estructura. Y como el bloque es ilusión, la jerarquía también lo es.
+
+### §.2. Lo que sí existe: rol, función, aspecto, relación
+
+> No hay niveles. Hay cuatro dimensiones de la existencia relacional.
+
+Si la jerarquía es ilusión, ¿qué la reemplaza? Cuatro dimensiones que **no implican verticalidad**:
+
+**Rol:** Lo que algo **hace** en la red. Su posición en un proceso, no en una escala. Un rol no está "arriba" ni "abajo": está *entre*.
+
+**Función:** Lo que algo **contribuye**. Su efecto sobre el conjunto. Una función no domina: *aporta*.
+
+**Aspecto:** La **cara** que algo presenta. La perspectiva desde la cual se lo ve. Un aspecto no es un nivel: es un *ángulo*.
+
+**Relación:** La **conexión** que algo tiene. El vínculo con otros. Una relación no subordina: *conecta*.
+
+```
+Las cuatro dimensiones de la existencia relacional
+
+  R = (rol, función, aspecto, relación)
+
+  Ninguna implica jerarquía.
+  Ninguna está "arriba" de otra.
+  Las cuatro son ortogonales:
+  un mismo ser puede tener
+  cualquier combinación.
+
+  Lo que se reconoce como coherente
+  es lo que integra las cuatro.
+  Lo que se reconoce como incoherente
+  es lo que las bloquea.
+```
+
+Esto conecta directamente con las **seis preguntas** (0-Ter): ninguna pregunta está "arriba" de otra; se explican entre sí. Y con el **ciclo C-K-P** (Sección II): ninguna etapa domina; cada una es necesaria. Y con el **180°** (§.17 de 0-Sexies): ningún polo es superior; son complementarios.
+
+> Rol, función, aspecto, relación. Cuatro dimensiones, ninguna arriba de otra. Lo coherente es lo que las integra.
+
+### §.3. La coherencia como criterio (no la jerarquía)
+
+> La coherencia no ordena: conecta. Y lo que conecta no tiene arriba ni abajo.
+
+La jerarquía usa un criterio vertical: "quién está arriba". La coherencia usa un criterio **relacional**: "qué tan bien se integra". Y la integración no es vertical: es **transversal**. Lo que se reconoce como coherente es lo que **integra las cuatro dimensiones** sin bloquear ninguna. Lo incoherente es lo que las bloquea.
+
+**✕ Criterio jerárquico:** "Esto está arriba, aquello abajo." El criterio es de posición vertical. Lo que está arriba domina. La coherencia se mide por rango.
+
+**✓ Criterio de coherencia:** "Esto se integra con aquello." El criterio es de conexión. Lo que se integra coexiste. La coherencia se mide por integración de rol, función, aspecto y relación.
+
+```
+Criterio jerárquico:  coherencia = rango
+Criterio relacional:  coherencia = integración
+
+Integración
+  I(x) = (rol ∧ función ∧ aspecto ∧ relación)
+  coherente:   las cuatro presentes
+  incoherente: alguna bloqueada
+
+La coherencia no tiene arriba ni abajo.
+Tiene centro y periferia — y el centro es relacional.
+Lo coherente es lo que integra.
+Lo incoherente es lo que bloquea.
+```
+
+> La coherencia no ordena en vertical: integra en horizontal. Y lo que integra en horizontal no tiene arriba ni abajo.
+
+### §.4. Emergencia sin jerarquía
+
+> La emergencia no sube de abajo hacia arriba. Aparece de relación en relación.
+
+La definición clásica de emergencia (§0.7) dice: "lo emergente no se añade; aparece cuando lo existente se organiza de cierta manera". Eso ya era relacional. Pero la **interpretación jerárquica** de la emergencia —"lo complejo emerge de lo simple"— introduce un eje vertical que el sistema no tiene. Sin jerarquía, la emergencia es **transversal**: no va de abajo hacia arriba, va de **relación en relación**.
+
+**✕ Emergencia jerárquica:** Lo simple (abajo) genera lo complejo (arriba). La emergencia es vertical. Lo complejo domina lo simple. La explicación es de niveles.
+
+**✓ Emergencia relacional:** Una configuración de relaciones genera otra. La emergencia es transversal. Ninguna configuración domina a otra. La explicación es de integración.
+
+```
+Emergencia jerárquica
+  E: nivel_n → nivel_{n+1}   (subida)
+  lo simple genera lo complejo
+
+Emergencia relacional
+  E: config_a → config_b    (transición)
+  una configuración genera otra
+
+Sin eje vertical:
+  la emergencia no "sube"
+  se reconfigura
+  y lo emergente es una nueva
+  integración de rol, función, aspecto, relación
+```
+
+Esto conecta con §.16 (membrana): la emergencia no ocurre "en un nivel superior", ocurre **en la membrana**, en el medio. Y con §.14 (perspectiva superior): la "perspectiva superior" no es un nivel jerárquico, es **otra dimensión** desde la cual la diferencia se revela. Lo "superior" es **otro ángulo**, no otro rango.
+
+> La emergencia no es una escalera. Es una red que se reconfigura. Y lo que emerge no está "arriba": está en otra relación.
+
+### §.5. La posibilidad como permiso
+
+> La posibilidad no se cuenta: se concede.
+
+Aquí está el salto más profundo. La **posibilidad estadística** dice: "P(evento) = número de casos favorables / número total de casos". Es un **conteo**. Pero si las relaciones son primarias, la posibilidad no es un conteo: es un **permiso**. Y el permiso es lo que la configuración actual **concede** en cada dirección. No se cuenta: se **abre**.
+
+**✕ Posibilidad estadística:** P(evento) = conteo de microestados. Todos los estados son igualmente posibles. La posibilidad es uniforme. No hay dirección privilegiada.
+
+**✓ Posibilidad como permiso:** Perm(C, d) = lo que la configuración C concede en la dirección d. La posibilidad es direccional. Hay gradiente. Cada configuración abre ciertas direcciones y cierra otras.
+
+```
+Posibilidad estadística
+  P(evento) = |casos favorables| / |casos totales|
+  conteo, uniforme, sin dirección
+
+Posibilidad como permiso
+  Perm(C, d) = p(C, d) · κ(C, d)
+    p = permeabilidad (§.11 de 0-Sexies)
+    κ = coherencia (§.6 de 0-Octies)
+    d = dirección
+
+  La posibilidad no se cuenta: se concede.
+  Y lo que se concede tiene gradiente.
+  Hay direcciones más permitidas que otras.
+  La posibilidad tiene forma.
+```
+
+```
+   configuración C
+        │
+        ├── d₁ (Perm alto)
+        ├── d₂ (Perm medio)
+        ├── d₃ (Perm bajo)
+        └── d₄ (Perm casi nulo)
+
+   No todos los caminos son iguales.
+   El permiso tiene gradiente.
+   La posibilidad tiene forma.
+```
+
+Y aquí está la clave: **la posibilidad como permiso es "en cualquier dirección"**. Es decir: el permiso está definido para toda dirección. Pero su valor varía. No es "todas las direcciones igualmente probables" (eso sería estadística). Es "todas las direcciones permitidas, con distinto grado" (eso es relación). El "cualquier dirección" no es "uniformidad": es **universalidad con gradiente**.
+
+> La posibilidad es permiso concedido en cualquier dirección: definido en todas, con gradiente en cada una. No uniforme, pero universal.
+
+### §.6. La física de la emergencia: la flecha como permiso
+
+> La flecha del tiempo no apunta hacia lo más probable. Apunta hacia lo más permitido.
+
+Esto tiene una consecuencia directa para la física: si la posibilidad es permiso, la **flecha del tiempo** (§0.4) no es "hacia el estado más probable" (estadística). Es "hacia el estado más permitido" (relación). La segunda ley de la termodinámica, leída así, no dice "la entropía aumenta porque hay más microestados". Dice: **"el sistema explora el campo de permisos"**. La entropía no es un conteo: es una **medida del permiso disponible**.
+
+**✕ Flecha estadística:** El tiempo va hacia más entropía porque hay más microestados. La flecha es un conteo. No hay dirección privilegiada: solo más y menos probable.
+
+**✓ Flecha como permiso:** El tiempo va hacia donde el permiso se abre. La flecha es direccional. El sistema explora el campo de permisos. Lo que emerge es lo que está permitido.
+
+```
+Flecha estadística
+  dS/dt > 0
+  S = k · ln(Ω)   (Ω = número de microestados)
+
+Flecha como permiso
+  dP/dt > 0
+  P = ∫ Perm(C, d) dd
+  la configuración explora el campo de permisos
+
+La entropía no es un conteo:
+es una medida del permiso disponible.
+Lo que emerge no es lo más probable:
+es lo que está permitido.
+
+Esto es §.10 (predisposición, no predestinación)
+llevado a la física.
+```
+
+> La entropía no cuenta microestados: mide el permiso disponible. Y la flecha del tiempo es la dirección en la que el permiso se abre.
+
+### §.7. Participación inteligente
+
+> No se controla la emergencia. Se ajusta el permiso.
+
+Si la posibilidad es permiso, participar inteligentemente en la emergencia no es **controlar** (eso sería jerarquía: imponer desde arriba). Es **ajustar** el permiso (eso es relación: modificar las condiciones desde dentro). Y ajustar el permiso es lo que el **metrónomo** (0-Nonies) hace: medir la coherencia y ajustar la fase. No impone el ritmo: **lo sintoniza**.
+
+**✕ Control (jerarquía):** Imponer desde arriba. Dictar el resultado. El que controla está "por encima". La relación es de dominación.
+
+**✓ Ajuste (relación):** Sintonizar desde dentro. Abrir o cerrar el permiso. El que ajusta está "en relación". La relación es de integración.
+
+```
+Control
+  C: imperio → resultado
+  el que controla está arriba
+  relación de dominación
+
+Ajuste
+  A: sintonía → permiso
+  el que ajusta está en relación
+  relación de integración
+
+El metrónomo no impone el ritmo:
+lo sintoniza.
+El plomo no impone la vertical:
+la revela.
+El nivel no impone la horizontal:
+la establece.
+
+Participar inteligentemente
+es ajustar el permiso,
+no dictar el resultado.
+```
+
+> No se dicta el resultado. Se ajusta el permiso. Y ajustar el permiso es la forma relacional de participar en la emergencia.
+
+### §.8. El principio completo
+
+> La jerarquía es la ilusión de la realidad: el bloque aplicado a la estructura. Lo que existe es rol, función, aspecto y relación — cuatro dimensiones de la existencia relacional, ninguna arriba de otra. Lo que se reconoce como coherente es lo que integra las cuatro; lo incoherente es lo que las bloquea. La coherencia no ordena en vertical: integra en horizontal. La emergencia no sube de abajo hacia arriba: aparece de relación en relación. La posibilidad no se cuenta: se concede. Y se concede en cualquier dirección — definida en todas, con gradiente en cada una. No uniforme, pero universal. La flecha del tiempo no apunta hacia lo más probable: apunta hacia lo más permitido. La entropía no cuenta microestados: mide el permiso disponible. Y participar inteligentemente no es controlar (eso sería jerarquía): es ajustar el permiso (eso es relación). El metrónomo no impone el ritmo: lo sintoniza. El plomo no impone la vertical: la revela. El nivel no impone la horizontal: la establece. La jerarquía se disuelve. La relación emerge.
+
+```
+jerarquía → ilusión → bloque → disolución → rol → función → aspecto → relación → coherencia integradora → emergencia transversal → posibilidad como permiso → permiso en cualquier dirección → flecha como permiso → entropía como permiso disponible → participación como ajuste
 ```
 
 ---
